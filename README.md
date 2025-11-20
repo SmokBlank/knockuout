@@ -37,4 +37,4 @@ Sistema de gestión para academia de artes marciales desarrollado en PHP MVC.
 
 1. **Clonar o descargar el proyecto**
    ```bash
-   Colocar en: C:\laragon\www\martial-arts-academy\
+   Colocar en: C:\laragon\www\martial-arts-academy\"# knockuout" 
