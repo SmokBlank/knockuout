@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: martial-arts-academy
+    env: php
+    plan: free
+    buildCommand: "composer install --no-dev --optimize-autoloader"
+    startCommand: "php -S 0.0.0.0:${PORT} -t public"
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: martial_arts_db
+          property: connectionString
+
+databases:
+  - name: martial_arts_db
+    plan: free
+    databaseName: martial_arts
+    user: martial_user
